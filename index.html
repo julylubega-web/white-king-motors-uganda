@@ -1,0 +1,84 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>White King Motors - Bakuli Kampala</title>
+<style>
+body{font-family:Arial;margin:0;background:#0A0A0A;color:#fff;text-align:center}
+.top{position:sticky;top:0;background:#000;padding:10px;border-bottom:1px solid #FFD700;font-size:13px}
+.hero{background:#000;padding:30px 14px}
+.logo{width:55px;height:55px;border-radius:50%;border:2px solid #FFD700;object-fit:cover}
+h1{font-size:34px;margin:10px 0}
+h1 span{color:#FFD700}
+.gold{background:#FFD700;color:#000;padding:15px 26px;border:none;border-radius:30px;font-weight:bold;margin:6px}
+.green{background:#22c55e;color:#fff;padding:15px 26px;border:none;border-radius:30px;font-weight:bold;margin:6px}
+.blackbtn{background:#fff;color:#000;padding:14px 24px;border:none;border-radius:30px;font-weight:bold;margin:6px}
+.badge{display:inline-block;background:#FFD700;color:#000;padding:6px 12px;border-radius:20px;font-weight:bold;font-size:12px}
+.section{padding:18px 12px;max-width:600px;margin:auto}
+.car{background:#111;border:1px solid #333;border-radius:22px;padding:16px;text-align:left;margin:12px 0}
+.car img{width:100%;height:170px;object-fit:cover;border-radius:16px;background:#222}
+.car h3{color:#fff;margin:8px 0 4px;font-size:19px}
+.car p{color:#aaa;font-size:13px;margin:4px 0 10px}
+input{width:92%;padding:13px;border-radius:14px;border:1px solid #333;background:#111;color:#fff;margin:5px}
+.box{background:#111;border:1px solid #333;border-radius:20px;padding:16px;margin:12px;text-align:left}
+#allCars{display:none}
+.locbox{background:#FFD700;color:#000;border-radius:20px;padding:18px;margin:12px}
+</style>
+<script>
+function buyWhatsApp(m){window.open("https://wa.me/256700389558?text="+encodeURIComponent(m))}
+function toggleAll(){var a=document.getElementById("allCars");var b=document.getElementById("viewBtn");if(a.style.display=="none"||a.style.display==""){a.style.display="block";b.innerHTML="Show Featured Only"}else{a.style.display="none";b.innerHTML="View All 15 Cars"}}
+function calcInstall(){var t=Number(document.getElementById("total").value);var f=Number(document.getElementById("first").value);var m=Number(document.getElementById("months").value||12);if(!t||!f){document.getElementById("calcResult").innerHTML="Fill total + first payment";return}document.getElementById("calcResult").innerHTML="You pay "+Math.ceil((t-f)/m).toLocaleString()+" UGX / month for "+m+" months"}
+function tradeIn(){buyWhatsApp("Hello White King, Trade-In. Old: "+document.getElementById("oldcar").value+" Want: "+document.getElementById("newcar").value)}
+</script>
+</head>
+<body>
+<div class="top">WHITE KING MOTORS - BAKULI, KAMPALA</div>
+<div class="hero">
+<img class="logo" src="https://i.ibb.co/JFCvWR6k/white-king-logo.webp">
+<h1>DRIVE LIKE <span>A KING</span></h1>
+<p style="color:#FFD700;font-weight:bold">WHERE COMFORT MEETS QUALITY</p>
+<p style="color:#FFD700;font-weight:bold">Bakuli Near Hass Petro Station, Kampala</p>
+<p style="color:#aaa">Clean Cars - Installments - Delivery Anywhere In Uganda<br>Tap Check Price - We send you REAL photos on WhatsApp</p>
+<br>
+<button class="gold" onclick="document.getElementById('cars').scrollIntoView()">View King Cars</button>
+<button class="green" onclick="buyWhatsApp('Hello White King, I want a car')">WhatsApp 0700 389 558</button>
+<br><a href="https://www.tiktok.com/@white_kingz" target="_blank"><button class="blackbtn">TikTok - 485K Followers</button></a>
+<br><a href="https://www.google.com/maps/search/?api=1&query=Bakuli+Hass+Petro+Station+Kampala" target="_blank"><button class="blackbtn">Get Directions To Bakuli</button></a>
+</div>
+<div style="background:#FFD700;color:#000;padding:12px;font-weight:bold">485K Followers - 6.7M Likes - @white_kingz - Bakuli Near Hass Petro Station</div>
+
+<div class="section" id="cars">
+<h2>KING COLLECTION - 15 REAL CARS</h2>
+<div class="car"><img src="https://i.ibb.co/RpKr66Mq/Screenshot-20261215-084735.png" alt="G-Wagon"><span class="badge">KING</span><h3>Mercedes G-Wagon G63 AMG</h3><p>Power. Respect. Whole street looks at you.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want G-Wagon, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/fzGG7CJp/Screenshot-20261215-084749.png" alt="V8"><h3>Toyota Land Cruiser V8</h3><p>The real boss car.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want V8, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/M5gPCZWK/Screenshot-20261215-084756.png" alt="Range Rover"><h3>Range Rover Sport</h3><p>Most beautiful SUV.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Range Rover Sport, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/k2rPR6Pw/Screenshot-20261215-084805.png" alt="Lexus"><h3>Lexus LX 570</h3><p>Presidential.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Lexus LX 570, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/5XQs3CxJ/Screenshot-20261215-084812.png" alt="Prado"><h3>Toyota Prado TX</h3><p>Clean, strong, luxury.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Prado TX, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/Xx9tPhYT/Screenshot-20261215-085150.png" alt="Probox"><span class="badge">BUSINESS KING</span><h3>Toyota Probox</h3><p>Business King. Saves fuel, never dies.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Probox, send me price')">Check Price</button></div>
+
+<button class="gold" id="viewBtn" onclick="toggleAll()">View All 15 Cars</button>
+<div id="allCars">
+<div class="car"><img src="https://i.ibb.co/qYZd5Z2j/Screenshot-20261215-084819.png" alt="Harrier"><h3>Toyota Harrier</h3><p>Black beauty.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Harrier, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/1tSj1qBw/Screenshot-20261215-084832.png" alt="Rav4"><h3>Toyota Rav4 2022</h3><p>New shape family SUV.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Rav4 2022, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/SDsJjLZS/Screenshot-20261215-084848.png" alt="Fortuner"><h3>Toyota Fortuner</h3><p>Strong for upcountry.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Fortuner, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/jB0zPbX/Screenshot-20261215-084857.png" alt="Alphard"><h3>Toyota Alphard</h3><p>VIP van.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Alphard, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/LzXNJN0q/Screenshot-20261215-085232.png" alt="BMW"><h3>BMW 3 Series</h3><p>Sporty executive sedan.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want BMW 3 Series, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/0yPjFKMg/Screenshot-20261215-085224.png" alt="Golf"><h3>VW Golf</h3><p>Small, fast, clean.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Golf, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/JRbsvwPh/Screenshot-20261215-085217.png" alt="Hilux"><h3>Toyota Hilux</h3><p>Strong pickup for work and upcountry.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Hilux, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/1GnHKkJY/Screenshot-20261215-085206.png" alt="CX-5"><h3>Mazda CX-5</h3><p>Red beauty. Smooth and stylish.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Mazda CX-5, send me price')">Check Price</button></div>
+<div class="car"><img src="https://i.ibb.co/MDNSYxmM/Screenshot-20261215-085156.png" alt="Noah"><h3>Toyota Noah</h3><p>Family van. Spacious and comfortable.</p><button class="gold" style="width:100%" onclick="buyWhatsApp('I want Noah, send me price')">Check Price</button></div>
+</div>
+</div>
+
+<div class="section">
+<div class="box"><h2 style="color:#FFD700">Installment Calculator</h2><input id="total" type="number" placeholder="Total price e.g. 95000000"><input id="first" type="number" placeholder="First payment e.g. 40000000"><input id="months" type="number" placeholder="Months e.g. 12"><button class="gold" onclick="calcInstall()">Calculate Monthly</button><div id="calcResult" style="color:#FFD700;font-weight:bold;margin-top:8px"></div></div>
+<div class="box"><h2 style="color:#FFD700">Trade-In</h2><input id="oldcar" placeholder="Your old car? e.g. Premio 2015"><input id="newcar" placeholder="Car you want? e.g. Harrier"><button class="gold" onclick="tradeIn()">Check Trade-In On WhatsApp</button></div>
+<div class="box"><h2 style="color:#FFD700">Showroom Video</h2><p style="color:#aaa">Real showroom in Bakuli - watch on TikTok</p><a href="https://www.tiktok.com/@white_kingz" target="_blank"><button style="background:#fff;color:#000;padding:13px 22px;border:none;border-radius:25px;font-weight:bold">Watch Showroom On TikTok</button></a></div>
+</div>
+
+<div class="section"><div class="locbox"><h2 style="margin:0">FIND US - BAKULI</h2><p style="font-weight:bold">Bakuli Near Hass Petro Station, Kampala<br>Mengo - Bakuli Road</p><p>Open: Monday - Saturday, 8am - 7pm</p><a href="https://www.google.com/maps/search/?api=1&query=Bakuli+Hass+Petro+Station+Kampala" target="_blank"><button style="background:#000;color:#fff;padding:14px 24px;border:none;border-radius:25px;font-weight:bold">Get Directions On Google Maps</button></a></div></div>
+
+<div style="background:#000;padding:22px;border-top:2px solid #FFD700"><h2 style="color:#FFD700">WHITE KING MOTORS</h2><p>Bakuli Near Hass Petro Station, Kampala<br>WhatsApp / Calls: 0700 389 558<br>TikTok: @white_kingz - 485K Followers</p></div>
+</body>
+  </html>
